@@ -22,6 +22,7 @@ h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.05;margin:0
 .card p{margin:0;max-width:34em;font-size:clamp(17px,2vw,22px)}
 .card small{font-size:14px;color:#e2cfae;max-width:40em}
 #end{opacity:0;visibility:hidden;pointer-events:none}
+#end a{display:inline-block;padding:6px 0;color:var(--gold);pointer-events:auto}#end a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
 button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 #go{background:var(--gold);color:#23140a;font-weight:700;font-size:19px;padding:12px 30px;border-radius:3px;text-shadow:none}
@@ -40,7 +41,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 <div class="shade"></div><div id="beat"></div>
 <div id="cap" aria-live="polite"><h2></h2><p></p><small></small></div>
 <div class="card" id="start"><h1>Igra znakova</h1><p>Dvadeset i dvije udruge. Jedna prijestolnica. Prijestolje od ruku.</p><button id="go" disabled>Karta se slaže…</button></div>
-<div class="card" id="end"><h1>Igra znakova</h1><p>Hrvatski savez gluhih i nagluhih i njegove 22 članice</p><small>Napravljeno za zabavu. Nije službeni sadržaj HSGN-a. Popis udruga: hsgn.hr/clanice, stanje 1. 10. 2025.</small></div>
+<div class="card" id="end"><h1>Igra znakova</h1><p>Hrvatski savez gluhih i nagluhih i njegove 22 članice</p><small>Napravljeno za zabavu. Nije službeni sadržaj HSGN-a. Popis udruga: hsgn.hr/clanice, stanje 1. 10. 2025.<br>Pitanja ili ispravak: <a href="mailto:shoxilabs.dev@gmail.com?subject=Igra%20znakova">shoxilabs.dev@gmail.com</a></small></div>
 <div id="bar" hidden><button id="play">Pauza</button><button id="snd" aria-pressed="false">Uključi zvuk</button><button id="fs">Cijeli zaslon</button><div id="dots"></div></div>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
